@@ -1,0 +1,59 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Data files and databases
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Log files
+logs/
+*.log
+*.jsonl
+
+# Downloaded content
+*.zip
+berezkin_pages/
+downloads/
+
+# Old archived files
+archive/
+
+# Translation and processing files
+notebook/*.db*
+notebook/*.log
+notebook/*.jsonl
+notebook/retry_list.txt
+
+# Progress tracking
+*progress*.json
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Sensitive configuration files
+config/secrets.py
+.env
